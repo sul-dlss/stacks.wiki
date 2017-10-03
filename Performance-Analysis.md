@@ -104,7 +104,7 @@ Without caching:
 ** Limited sample size, got bored and gave up.
 ```
 
-With caching enabled:
+With caching enabled (requested via stacks):
 
 ```
             50%       75%      90%       95%       99%       99.9%
